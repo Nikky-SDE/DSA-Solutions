@@ -6,11 +6,13 @@ DSA Solutions of 2027.
 ## Array
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/Nikky-SDE/DSA-Solutions/tree/master/0036-valid-sudoku) |
 | [0238-product-of-array-except-self](https://github.com/Nikky-SDE/DSA-Solutions/tree/master/0238-product-of-array-except-self) |
 | [2506-count-pairs-of-similar-strings](https://github.com/Nikky-SDE/DSA-Solutions/tree/master/2506-count-pairs-of-similar-strings) |
 ## Hash Table
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/Nikky-SDE/DSA-Solutions/tree/master/0036-valid-sudoku) |
 | [2506-count-pairs-of-similar-strings](https://github.com/Nikky-SDE/DSA-Solutions/tree/master/2506-count-pairs-of-similar-strings) |
 ## String
 |  |
@@ -28,4 +30,8 @@ DSA Solutions of 2027.
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Nikky-SDE/DSA-Solutions/tree/master/0238-product-of-array-except-self) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/Nikky-SDE/DSA-Solutions/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->

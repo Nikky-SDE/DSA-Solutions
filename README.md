@@ -6,6 +6,7 @@ DSA Solutions of 2027.
 ## Array
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Nikky-SDE/DSA-Solutions/tree/master/0238-product-of-array-except-self) |
 | [2506-count-pairs-of-similar-strings](https://github.com/Nikky-SDE/DSA-Solutions/tree/master/2506-count-pairs-of-similar-strings) |
 ## Hash Table
 |  |
@@ -23,4 +24,8 @@ DSA Solutions of 2027.
 |  |
 | ------- |
 | [2506-count-pairs-of-similar-strings](https://github.com/Nikky-SDE/DSA-Solutions/tree/master/2506-count-pairs-of-similar-strings) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/Nikky-SDE/DSA-Solutions/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
